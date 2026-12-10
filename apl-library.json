@@ -3,7 +3,7 @@
  "package": "webargs",
  "version": "1.0.0",
  "title": "مكتبة webargs للغة APL",
- "description": "مكتبة webargs للغة APL. كلمات عربية للغة APL تلف حزمة webargs.",
+ "description": "تحليل مدخلات طلبات HTTP والتحقّق منها بأسماء عربية: الأطر والحقول.",
  "entry": "webargs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
